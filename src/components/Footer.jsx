@@ -6,7 +6,7 @@ const Footer = () => {
   const whatsappUrl = `https://wa.me/${phoneNumber}`;
 
   return (
-    <footer className="py-8 px-5 text-center h-[50vh] flex flex-col items-center justify-center" style={{ background: 'rgb(26, 58, 74)' }}>
+    <footer className="py-8 px-5 text-center h-[20vh] flex flex-col items-center justify-center" style={{ background: 'rgb(26, 58, 74)' }}>
       {/* الرسالة الإعلانية */}
       <div className="mb-4">
         <p className="text-sm font-medium" style={{ color: 'rgba(245, 237, 224, 0.8)' }}>
@@ -25,9 +25,7 @@ const Footer = () => {
         </a>
       </div>
       
-      <p className="text-[10px] opacity-50 mt-4 text-[#f5ede0]">
-        © 2026 All Rights Reserved
-      </p>
+ 
     </footer>
   );
 };
